@@ -1,5 +1,5 @@
 This repository accompanies the paper 
-M. Vanrespaille, D. J. Fritzewski, V. Vanlaer, C. Aerts; *Asteroseismic forward modelling of 36 β Cep pulsators and inferences on their internal differential rotation* ; submitted to Astronomy & Astrophysics
+M. Vanrespaille, D. J. Fritzewski, V. Vanlaer, C. Aerts; *Asteroseismic forward modelling of 36 β Cep pulsators and inferences on their internal differential rotation* ; accepted for publication in Astronomy & Astrophysics on 30/11/2026
 
 Questions regarding the figures, data, code and inlists in this repository should be addressed to corresponding author M. Vanrespaille (mathijs.vanrespaille@kuleuven.be)
 
